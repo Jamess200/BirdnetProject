@@ -40,7 +40,7 @@ Clone the repository to your local machine.
    ```
 
 2. **Open the Notebooks in Google Colab**:
-The main tools for different stages of analysis and processing are provided as Jupyter Notebooks. You can open them in Google Colab using the provided links bellow.
+The main tools for different stages of analysis and processing are provided as Jupyter Notebooks. You can open them in Google Colab using the provided links below.
 
 - **Time test**:
 
@@ -56,7 +56,7 @@ The main tools for different stages of analysis and processing are provided as J
      <a href="https://colab.research.google.com/github/Jamess200/BirdnetProject/blob/main/Files/scripts/BirdNETAudio_To_CSV.ipynb">
        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" style="vertical-align: middle;"/>
      </a>
-   </span>: This notebook is used for processing each trasects audio files indevidually with the BirdNET model to extract bird song data into a CSV format. It serves as the primary tool for converting audio inputs into structured tidy data, including identified bird species and confidence levels that can be used for further analysis.
+   </span>: This notebook is used for processing each transect's audio files individually with the BirdNET model to extract bird song data into a CSV format. It serves as the primary tool for converting audio inputs into structured tidy data, including identified bird species and confidence levels that can be used for further analysis.
 
 - **Testing BirdNET Accuracy**:
 
